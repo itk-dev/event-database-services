@@ -8,6 +8,9 @@ See [keep a changelog] for information about writing changes to this log.
 
 ## [Unreleased]
 
+- [PR-5](https://github.com/itk-dev/event-database-services/pull/5)
+  Update Elasticsearch to 8.19.26, the same version as event-database-imports and event-database-api
+
 ## [1.1.1] - 2026-11-10
 
 - [PR-4](https://github.com/itk-dev/event-database-services/pull/4)
